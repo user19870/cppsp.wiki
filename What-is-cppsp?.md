@@ -9,9 +9,18 @@ Welcome to the cppsp wiki!
 * Optional: put the folder path of exe to environment
 
 # Warning ⚠️
-* Cannot accept any space/blank before keyword!⚠️Only under v1.2
-
-* No multi-line!
+* Cannot accept any space/blank before keyword before v1.2! 
+* No multi-line before v1.3!
+* ＠command() will never be multi-line but you can use following as an alternative
+```
+＠command("-f1 -f2 ..... -f5") 
+＠command("-f6 -f7 ....-f10") 
+```
+under ＃overwritender ＃overwrite
+```
+＠command("g++ -Os -m64 -nostdlib  -shared ") 
+＠command(" -o dll.dll dll.cpp") 
+ ```
 
 # Usage
 * Use cmd or other console to compiler .cppsp file: cppsp_compiler(if not in environment path:.\cppsp_compiler.exe or c:...\cppsp_compiler.exe) script.cppsp
